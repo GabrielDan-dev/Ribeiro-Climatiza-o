@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07182C">
+<meta property="og:title" content="Ribeiro Climatização">
+<meta property="og:description" content="Limpeza, instalação e manutenção de ar-condicionado em São Roque, Mairinque, Alumínio, Ibiúna, Sorocaba, Vargem Grande Paulista, Cotia e região.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2244%22%20fill%3D%22%23021A2E%22/%3E%3Cg%20transform%3D%22translate%2814.0%2014.0%29%20scale%280.86%29%22%3E%3Cpath%20d%3D%22M134.0%2050.0L134.0%2010.0M134.0%2026.0L124.4%2016.4M134.0%2026.0L143.6%2016.4M134.0%2050.0L99.4%2030.0M113.2%2038.0L100.1%2041.5M113.2%2038.0L109.7%2024.9M134.0%2050.0L99.4%2070.0M113.2%2062.0L109.7%2075.1M113.2%2062.0L100.1%2058.5M134.0%2050.0L134.0%2090.0M134.0%2074.0L143.6%2083.6M134.0%2074.0L124.4%2083.6M134.0%2050.0L168.6%2070.0M154.8%2062.0L167.9%2058.5M154.8%2062.0L158.3%2075.1M134.0%2050.0L168.6%2030.0M154.8%2038.0L158.3%2024.9M154.8%2038.0L167.9%2041.5%22%20stroke%3D%22%238FDCFA%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M99%2070C62%2082%2050%20104%2064%20120C80%20138%20128%20136%20132%20158C135%20176%20118%20186%20100%20190%22%20stroke%3D%22%232A9FE0%22%20stroke-width%3D%2213%22/%3E%3Cpath%20d%3D%22M76%2054C44%2066%2030%2096%2044%20122C56%20144%2098%20146%20108%20160%22%20stroke%3D%22%232A9FE0%22%20stroke-width%3D%229%22%20opacity%3D%22.55%22/%3E%3C/g%3E%3C/svg%3E">
+<title>Ribeiro Climatização</title>
+<meta name="description" content="Limpeza, instalação e manutenção de ar-condicionado em São Roque, Mairinque, Alumínio, Ibiúna, Sorocaba, Vargem Grande Paulista e Cotia (SP). PMOC e planos para empresas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Outfit:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Ribeiro Climatização",
+  "description": "Limpeza, instalação e manutenção de ar-condicionado. PMOC e planos de manutenção para empresas, projetos de infraestrutura e câmaras frias.",
+  "telephone": "+55-15-99621-0972",
+  "email": "ribeiros.climatizacao@gmail.com",
+  "taxID": "64.604.165/0001-55",
+  "address": { "@type": "PostalAddress", "streetAddress": "Rua Santa Leocádia, Jardim Villaça", "addressLocality": "São Roque", "addressRegion": "SP", "postalCode": "18135-310", "addressCountry": "BR" },
+  "areaServed": [
+    { "@type": "City", "name": "São Roque, SP" },
+    { "@type": "City", "name": "Mairinque, SP" },
+    { "@type": "City", "name": "Alumínio, SP" },
+    { "@type": "City", "name": "Ibiúna, SP" },
+    { "@type": "City", "name": "Sorocaba, SP" },
+    { "@type": "City", "name": "Vargem Grande Paulista, SP" },
+    { "@type": "City", "name": "Cotia, SP" }
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Limpeza de ar-condicionado" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação de ar-condicionado" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção preventiva e corretiva de ar-condicionado" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "PMOC para empresas" } }
+  ]
+}
+</script>
+<style>
+/* Movimento: ar frio correndo pela abertura (canvas que reage ao cursor), antes/depois arrastável, mapa das cidades com rotas animadas e respostas ao toque do visitante.
+   Layout: vitrine de um serviço local — abertura com a limpeza em destaque, depois os três serviços mais pedidos em faixas largas, uma seção enxuta para empresas e o pedido de orçamento. */
+:root {
+  --bg: #07182C; --surface: #0C2239; --band: #0A1F35; --line: #1C3857; --line-soft: #14304C;
+  --fg: #E7EEF6; --muted: #9DB0C5; --ice: #7DB7E2; --on-ice: #06172B; --soft-ice: #7DB7E21F;
+  --ok: #6CCCA8; --warn: #E9B36A; --focus: #BFE0FA; --ill-fill: #10294A;
+  --display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --wrap: 1180px;
+  --brand: "Outfit", "Archivo", Arial, sans-serif; --mk-ice: #8FDCFA; --mk-air: #2A9FE0;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --bg: #F2F5F8; --surface: #FFFFFF; --band: #E7EEF5; --line: #CFDAE5; --line-soft: #E1E8EF;
+  --fg: #0A1C30; --muted: #4E6278; --ice: #1F5EA0; --on-ice: #FFFFFF; --soft-ice: #1F5EA014;
+  --ok: #17775A; --warn: #A05F0C; --focus: #1F5EA0; --ill-fill: #EAF2F9; --mk-ice: #2A9FE0; --mk-air: #0B3B66; color-scheme: light } }
+:root[data-theme="light"] {
+  --bg: #F2F5F8; --surface: #FFFFFF; --band: #E7EEF5; --line: #CFDAE5; --line-soft: #E1E8EF;
+  --fg: #0A1C30; --muted: #4E6278; --ice: #1F5EA0; --on-ice: #FFFFFF; --soft-ice: #1F5EA014;
+  --ok: #17775A; --warn: #A05F0C; --focus: #1F5EA0; --ill-fill: #EAF2F9; --mk-ice: #2A9FE0; --mk-air: #0B3B66; color-scheme: light }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: var(--wrap); margin-inline: auto; padding-inline: clamp(16px, 4vw, 40px); }
+a { color: var(--ice); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+p { margin: 0; }
+.eyebrow { font-family: var(--body); font-weight: 600; font-size: 15px; color: var(--ice); }
+.skip { position: absolute; left: -9999px; top: 8px; background: var(--ice); color: var(--on-ice); padding: 8px 14px; z-index: 50; }
+.skip:focus { left: 16px; }
+
+.mark { display: block; flex: none; }
+.lockup { display: flex; flex-direction: column; align-items: center; gap: 6px; color: var(--fg); }
+.lockup b { font-family: var(--brand); font-weight: 700; font-size: 26px; line-height: 1; letter-spacing: .01em; }
+.lockup small { font-family: var(--brand); font-weight: 500; font-size: 9.5px; line-height: 1; letter-spacing: .24em; padding-left: .24em; color: var(--mk-ice); }
+
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line-soft); }
+.top .wrap { display: flex; align-items: center; gap: 24px; min-height: 64px; position: relative; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--fg); }
+.brand b { font-family: var(--brand); font-weight: 700; font-size: 17px; letter-spacing: 0.02em; }
+.brand small { display: block; font-family: var(--brand); font-weight: 500; font-size: 9.5px; letter-spacing: 0.22em; color: var(--mk-ice); margin-top: 1px; }
+.nav { display: flex; gap: 24px; margin-left: auto; }
+.nav a { color: var(--muted); text-decoration: none; font-size: 14.5px; font-weight: 500; }
+.nav a:hover { color: var(--fg); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px/1 var(--body); padding: 14px 22px; border-radius: 4px; border: 1px solid transparent; cursor: pointer; text-decoration: none; transition: background-color .15s, border-color .15s, transform .15s; white-space: nowrap; }
+.btn-primary { background: var(--ice); color: var(--on-ice); }
+.btn-primary:hover { background: color-mix(in srgb, var(--ice) 86%, var(--fg)); }
+.btn-ghost { border-color: var(--line); color: var(--fg); background: transparent; }
+.btn-ghost:hover { border-color: var(--ice); }
+.btn:active { transform: translateY(1px); }
+.btn-sm { padding: 10px 14px; font-size: 14px; }
+.menu-btn { display: none; margin-left: auto; }
+@media (max-width: 860px) {
+  .nav { display: none; }
+  .menu-btn { display: inline-flex; }
+  .top .cta { display: none; }
+  .nav.open { display: flex; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding-block: 8px; }
+  .nav.open a { padding: 12px clamp(16px, 4vw, 40px); font-size: 16px; }
+}
+
+.hero { padding-block: clamp(44px, 7vw, 88px) clamp(48px, 7vw, 88px); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero h1 { font-size: clamp(42px, 6.6vw, 88px); line-height: 0.94; font-weight: 800; font-stretch: 72%; text-transform: uppercase; margin-top: 16px; }
+.hero h1 em { font-style: normal; color: var(--ice); }
+.hero .lede { margin-top: 22px; font-size: clamp(17px, 1.6vw, 19px); color: var(--muted); max-width: 32em; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.hero .reach { margin-top: 28px; font-size: 15px; color: var(--muted); }
+.hero .reach strong { color: var(--fg); font-weight: 600; }
+
+.ill { display: block; width: 100%; height: auto; max-width: 100%; overflow: visible; }
+.ill .f { fill: var(--ill-fill); stroke: var(--ice); stroke-width: 3; stroke-linejoin: round; }
+.ill .s { fill: none; stroke: var(--ice); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.ill .thin { stroke-width: 2; opacity: .7; }
+.ill .dot, .ill .spk { fill: var(--ice); }
+.ill .air { fill: none; stroke: var(--ice); stroke-width: 2.6; stroke-linecap: round; opacity: .75; stroke-dasharray: 26 10; animation: flow 2.4s linear infinite; }
+.ill .a2 { opacity: .5; animation-duration: 2.9s; }
+.ill .a3 { opacity: .32; animation-duration: 3.4s; }
+@keyframes flow { to { stroke-dashoffset: -72; } }
+.feat-ill { margin: 4px 0 18px; }
+.feature { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: clamp(24px, 3vw, 36px); position: relative; overflow: hidden; }
+.feature::after { content: ""; position: absolute; right: -50px; top: -40px; width: 200px; height: 260px; background: var(--ice); opacity: .08; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%3E%3Cpath%20d%3D%22M134.0%2050.0L134.0%2010.0M134.0%2026.0L124.4%2016.4M134.0%2026.0L143.6%2016.4M134.0%2050.0L99.4%2030.0M113.2%2038.0L100.1%2041.5M113.2%2038.0L109.7%2024.9M134.0%2050.0L99.4%2070.0M113.2%2062.0L109.7%2075.1M113.2%2062.0L100.1%2058.5M134.0%2050.0L134.0%2090.0M134.0%2074.0L143.6%2083.6M134.0%2074.0L124.4%2083.6M134.0%2050.0L168.6%2070.0M154.8%2062.0L167.9%2058.5M154.8%2062.0L158.3%2075.1M134.0%2050.0L168.6%2030.0M154.8%2038.0L158.3%2024.9M154.8%2038.0L167.9%2041.5%22%20stroke%3D%22%23000%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M99%2070C62%2082%2050%20104%2064%20120C80%20138%20128%20136%20132%20158C135%20176%20118%20186%20100%20190%22%20stroke%3D%22%23000%22%20stroke-width%3D%2213%22/%3E%3Cpath%20d%3D%22M76%2054C44%2066%2030%2096%2044%20122C56%20144%2098%20146%20108%20160%22%20stroke%3D%22%23000%22%20stroke-width%3D%229%22%20opacity%3D%22.55%22/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%3E%3Cpath%20d%3D%22M134.0%2050.0L134.0%2010.0M134.0%2026.0L124.4%2016.4M134.0%2026.0L143.6%2016.4M134.0%2050.0L99.4%2030.0M113.2%2038.0L100.1%2041.5M113.2%2038.0L109.7%2024.9M134.0%2050.0L99.4%2070.0M113.2%2062.0L109.7%2075.1M113.2%2062.0L100.1%2058.5M134.0%2050.0L134.0%2090.0M134.0%2074.0L143.6%2083.6M134.0%2074.0L124.4%2083.6M134.0%2050.0L168.6%2070.0M154.8%2062.0L167.9%2058.5M154.8%2062.0L158.3%2075.1M134.0%2050.0L168.6%2030.0M154.8%2038.0L158.3%2024.9M154.8%2038.0L167.9%2041.5%22%20stroke%3D%22%23000%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M99%2070C62%2082%2050%20104%2064%20120C80%20138%20128%20136%20132%20158C135%20176%20118%20186%20100%20190%22%20stroke%3D%22%23000%22%20stroke-width%3D%2213%22/%3E%3Cpath%20d%3D%22M76%2054C44%2066%2030%2096%2044%20122C56%20144%2098%20146%20108%20160%22%20stroke%3D%22%23000%22%20stroke-width%3D%229%22%20opacity%3D%22.55%22/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; pointer-events: none; }
+.badge { display: inline-block; font-family: var(--body); font-weight: 600; font-size: 13px; padding: 5px 10px; background: var(--ice); color: var(--on-ice); border-radius: 3px; }
+.feature h2 { font-size: clamp(30px, 3.4vw, 42px); font-weight: 800; font-stretch: 78%; text-transform: uppercase; line-height: 1; margin-top: 18px; }
+.feature > p { color: var(--muted); margin-top: 12px; }
+.benefits { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 12px; }
+.benefits li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 15.5px; }
+.benefits svg { width: 20px; height: 20px; margin-top: 3px; }
+.benefits path { stroke: var(--ice); }
+.feature .btn { margin-top: 26px; width: 100%; }
+
+.signs { background: var(--band); border-block: 1px solid var(--line-soft); padding-block: clamp(40px, 6vw, 64px); }
+.signs .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 28px 56px; align-items: center; }
+.signs h2 { font-size: clamp(26px, 3vw, 38px); font-weight: 750; font-stretch: 82%; text-transform: uppercase; line-height: 1.02; }
+.signs ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.signs li { padding-block: 14px; border-bottom: 1px solid var(--line); font-size: 16.5px; font-weight: 500; display: flex; gap: 14px; align-items: center; }
+.signs li svg { flex: none; width: 28px; height: 28px; fill: none; stroke: var(--ice); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.signs .hint { grid-column: 2; color: var(--muted); font-size: 15px; }
+
+section { padding-block: clamp(56px, 8vw, 100px); }
+.area { padding-block: clamp(48px, 7vw, 80px); border-bottom: 1px solid var(--line-soft); }
+.area .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 28px 64px; align-items: start; }
+.area h2 { font-size: clamp(30px, 3.8vw, 48px); font-weight: 800; font-stretch: 76%; text-transform: uppercase; line-height: .98; margin-top: 12px; }
+.area .intro p { color: var(--muted); margin-top: 14px; max-width: 28em; }
+.cities { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.cities li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.cities .name { font-family: var(--display); font-stretch: 80%; font-weight: 750; font-size: clamp(24px, 2.8vw, 34px); text-transform: uppercase; line-height: 1.05; }
+.cities .uf { font-size: 13px; color: var(--muted); }
+.cities li.base .name { color: var(--ice); }
+.cities li.base .uf { color: var(--ice); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 20px 64px; align-items: end; margin-bottom: clamp(32px, 5vw, 52px); }
+.sec-head h2 { font-size: clamp(32px, 4.2vw, 54px); font-weight: 800; font-stretch: 76%; text-transform: uppercase; line-height: .98; margin-top: 12px; }
+.sec-head p { color: var(--muted); max-width: 36em; }
+.main-svc { display: grid; border-top: 1px solid var(--line); }
+.row-svc { display: grid; grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1.3fr) auto; gap: 16px 40px; align-items: center; padding-block: 34px; border-bottom: 1px solid var(--line); }
+.row-svc .pic { width: 150px; }
+.row-svc h3 { font-size: clamp(26px, 2.8vw, 36px); font-weight: 800; font-stretch: 80%; text-transform: uppercase; line-height: 1; }
+.row-svc .tagline { margin-top: 8px; font-size: 14px; color: var(--ice); font-weight: 600; }
+.row-svc p.desc { color: var(--muted); }
+.row-svc .btn { justify-self: end; }
+
+.biz { background: var(--surface); border-block: 1px solid var(--line); }
+.biz-main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.offer { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: clamp(22px, 3vw, 34px); display: grid; grid-template-rows: auto auto auto auto 1fr auto; gap: 12px; }
+.offer .ill { max-width: 220px; margin-bottom: 8px; }
+.offer h3 { font-size: clamp(26px, 2.6vw, 34px); font-weight: 800; font-stretch: 78%; text-transform: uppercase; line-height: 1; }
+.offer > p { color: var(--muted); }
+.offer .badge { justify-self: start; }
+.offer .benefits { align-content: start; }
+.offer .btn { justify-self: start; margin-top: 10px; }
+.biz-more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; margin-top: 28px; border-top: 1px solid var(--line); }
+.biz-more > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; align-items: center; padding-block: 20px; border-bottom: 1px solid var(--line); }
+.biz-more h3 { font-size: 19px; font-weight: 750; font-stretch: 86%; text-transform: uppercase; }
+.biz-more p { color: var(--muted); font-size: 15px; grid-column: 1; }
+.biz-more .link-btn { grid-column: 2; grid-row: 1 / span 2; }
+.biz-link { display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 26px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 4px; color: var(--fg); text-decoration: none; font-size: 15px; font-weight: 500; transition: border-color .15s; }
+.biz-link:hover { border-color: var(--ice); }
+.biz-link .tagx { font-weight: 700; color: var(--ice); }
+.biz-link .arr { color: var(--ice); }
+.link-btn { justify-self: start; background: none; border: 0; padding: 4px 0; font: 600 15px/1.2 var(--body); color: var(--ice); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.link-btn:hover { text-decoration-thickness: 2px; }
+
+.how ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; counter-reset: s; }
+.how li { counter-increment: s; border-top: 2px solid var(--ice); padding-top: 18px; }
+.how li::before { content: counter(s); display: block; font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: 40px; line-height: 1; color: var(--ice); margin-bottom: 10px; }
+.how b { display: block; font-family: var(--display); font-stretch: 90%; font-size: 20px; font-weight: 700; }
+.how span { display: block; color: var(--muted); margin-top: 6px; }
+
+.contact { border-top: 1px solid var(--line-soft); }
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.contact h2 { font-size: clamp(32px, 4.2vw, 54px); font-weight: 800; font-stretch: 76%; text-transform: uppercase; line-height: .98; margin-top: 12px; }
+.contact .intro > p { color: var(--muted); margin-top: 16px; max-width: 30em; }
+.channels { margin-top: 30px; border-top: 1px solid var(--line); }
+.channel { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding-block: 16px; border-bottom: 1px solid var(--line-soft); }
+.channel .k { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
+.channel .v { font-size: 17px; font-weight: 500; overflow-wrap: anywhere; user-select: all; }
+.copy { font: 500 13px/1 var(--body); color: var(--ice); background: transparent; border: 1px solid var(--line); border-radius: 3px; padding: 8px 10px; cursor: pointer; min-width: 80px; }
+.copy:hover { border-color: var(--ice); }
+
+form { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: clamp(20px, 3vw, 32px); display: grid; gap: 20px; }
+form h3 { font-size: 24px; font-stretch: 86%; font-weight: 750; text-transform: uppercase; }
+form > p { color: var(--muted); font-size: 14.5px; margin-top: -12px; }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.field { display: grid; gap: 6px; min-width: 0; }
+.field label, fieldset legend { font-size: 14px; font-weight: 600; }
+.opt { font-weight: 400; color: var(--muted); }
+input[type="text"], input[type="number"], select, textarea { width: 100%; font: 400 16px/1.4 var(--body); color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 11px 12px; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--focus); outline-offset: 0; border-color: transparent; }
+textarea { min-height: 92px; resize: vertical; }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 10px; min-width: 0; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice { position: relative; }
+.choice input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.choice span { display: inline-block; padding: 9px 14px; border: 1px solid var(--line); border-radius: 4px; font-size: 14px; }
+.choice input:checked + span { border-color: var(--ice); background: var(--soft-ice); }
+.choice input:checked + span::before { content: "✓ "; color: var(--ice); font-weight: 700; }
+.choice input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
+.err { color: var(--warn); font-size: 13px; }
+.preview { border: 1px dashed var(--line); border-radius: 4px; padding: 14px; font-size: 14px; white-space: pre-wrap; color: var(--fg); background: var(--bg); max-height: 260px; overflow: auto; }
+.form-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.status { font-size: 14px; color: var(--ok); }
+
+footer { border-top: 1px solid var(--line); padding-block: 40px 48px; }
+footer .wrap { display: grid; grid-template-columns: 130px minmax(0, 1fr) auto; gap: 24px 40px; align-items: start; }
+footer p { font-size: 14px; color: var(--muted); }
+footer nav { display: grid; gap: 6px; font-size: 14px; }
+footer nav a { color: var(--muted); text-decoration: none; }
+footer nav a:hover { color: var(--fg); }
+
+@media (max-width: 960px) {
+  .hero .wrap, .sec-head, .contact .wrap, .signs .wrap, .area .wrap { grid-template-columns: minmax(0, 1fr); }
+  .signs .hint { grid-column: auto; }
+  .row-svc { grid-template-columns: 120px minmax(0, 1fr); }
+  .row-svc .pic { width: 120px; grid-row: span 3; align-self: start; }
+  .row-svc p.desc, .row-svc .btn { grid-column: 2; }
+  .row-svc .btn { justify-self: start; }
+  .biz-main, .biz-more { grid-template-columns: minmax(0, 1fr); }
+  footer .wrap { grid-template-columns: 110px minmax(0, 1fr); }
+  footer nav { grid-column: 1 / -1; grid-auto-flow: column; justify-content: start; gap: 20px; }
+}
+@media (max-width: 600px) {
+  .signs ul { grid-template-columns: minmax(0, 1fr); }
+  .row-svc { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-block: 28px; }
+  .row-svc .pic { width: 150px; grid-row: auto; }
+  .row-svc p.desc, .row-svc .btn { grid-column: auto; }
+  .how ol { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .biz-more > div { grid-template-columns: minmax(0, 1fr); }
+  .biz-more .link-btn { grid-column: 1; grid-row: auto; }
+  .row { grid-template-columns: minmax(0, 1fr); }
+  footer .wrap { grid-template-columns: minmax(0, 1fr); }
+  footer .mark.full { width: 110px; }
+  footer nav { grid-auto-flow: row; }
+}
+/* ---------- movimento e interação */
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(7px); } }
+@keyframes sweep { 0%,100% { transform: rotate(-70deg); } 50% { transform: rotate(35deg); } }
+@keyframes dash { to { stroke-dashoffset: -40; } }
+@keyframes pulse { 0% { r: 5; opacity: .7; } 100% { r: 18; opacity: 0; } }
+@keyframes ring { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(1.7); opacity: 0; } }
+.progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; }
+.progress i { display: block; height: 100%; width: 100%; background: var(--ice); transform-origin: 0 50%; transform: scaleX(0); }
+.top { transition: box-shadow .25s, background-color .25s; }
+.top.scrolled { box-shadow: 0 10px 30px -18px rgba(0,0,0,.55); }
+.btn { transition: background-color .15s, border-color .15s, transform .18s, box-shadow .18s; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -12px var(--ice); }
+.hero { position: relative; overflow: hidden; isolation: isolate; }
+.hero .wrap { position: relative; z-index: 1; }
+.air-bg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: .9;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.hero .eyebrow, .hero h1, .hero .lede, .hero .actions, .hero .reach, .hero .biz-link, .hero .feature { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+.hero h1 { animation-delay: .08s; } .hero .lede { animation-delay: .18s; } .hero .actions { animation-delay: .26s; }
+.hero .reach, .hero .biz-link { animation-delay: .34s; } .hero .feature { animation-delay: .22s; }
+.feature { transform-style: preserve-3d; transition: transform .25s ease-out, box-shadow .25s; will-change: transform; }
+.feature:hover { box-shadow: 0 30px 60px -30px rgba(0,0,0,.5); }
+
+
+.sign { width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); color: var(--fg); font: 500 16.5px/1.4 var(--body); padding: 14px 10px 14px 0; display: flex; gap: 14px; align-items: center; cursor: pointer; transition: background-color .2s, padding .2s; border-radius: 0; }
+.sign svg { flex: none; width: 28px; height: 28px; fill: none; stroke: var(--ice); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s; }
+.sign .box { margin-left: auto; width: 22px; height: 22px; border: 1.5px solid var(--line); border-radius: 4px; display: grid; place-items: center; flex: none; transition: background-color .2s, border-color .2s; }
+.sign .box svg { width: 14px; height: 14px; stroke: var(--on-ice); stroke-width: 2.6; opacity: 0; }
+.sign:hover { background: var(--soft-ice); padding-left: 10px; }
+.sign:hover > svg { transform: scale(1.12) rotate(-6deg); }
+.sign[aria-pressed="true"] .box { background: var(--ice); border-color: var(--ice); }
+.sign[aria-pressed="true"] .box svg { opacity: 1; }
+.signs ul li { padding: 0; border: 0; display: block; }
+.diag { grid-column: 2; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 24px; align-items: center; }
+.diag .meter { grid-column: 1 / -1; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.diag .meter i { display: block; height: 100%; width: 0; background: var(--ice); border-radius: 99px; transition: width .5s cubic-bezier(.2,.7,.2,1), background-color .3s; }
+.diag .meter i.hot { background: var(--warn); }
+.diag p { color: var(--muted); font-size: 15px; }
+.diag p b { color: var(--fg); }
+
+.ba-sec .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.ba-sec h2 { font-size: clamp(32px, 4.2vw, 54px); font-weight: 800; font-stretch: 76%; text-transform: uppercase; line-height: .98; margin-top: 12px; }
+.ba-sec .intro p { color: var(--muted); margin-top: 14px; max-width: 30em; }
+.ba-sec .intro .small { font-size: 13.5px; margin-top: 18px; }
+.ba { position: relative; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); touch-action: pan-y; }
+.ba svg { display: block; width: 100%; height: auto; }
+.ba .coil-bg { fill: var(--ill-fill); }
+.ba .fin { stroke: var(--ice); stroke-width: 2; opacity: .55; }
+.ba .tube { stroke: var(--ice); stroke-width: 7; stroke-linecap: round; opacity: .35; fill: none; }
+.ba .spk { fill: var(--ice); }
+.ba .handle line { stroke: var(--fg); stroke-width: 3; }
+.ba .handle circle { fill: var(--fg); }
+.ba .handle path { stroke: var(--bg); stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.ba input:focus-visible + .ba-focus { outline: 2px solid var(--focus); outline-offset: -4px; }
+.ba-focus { position: absolute; inset: 0; pointer-events: none; border-radius: 8px; }
+.ba .tag { position: absolute; top: 12px; font-family: var(--body); font-weight: 600; font-size: 13px; padding: 5px 10px; border-radius: 3px; pointer-events: none; }
+.ba .tag.l { left: 12px; background: #5C4A30; color: #F3E9DA; }
+.ba .tag.r { right: 12px; background: var(--ice); color: var(--on-ice); }
+
+.row-svc { transition: background-color .25s; }
+.row-svc:hover { background: linear-gradient(90deg, var(--soft-ice), transparent 70%); }
+.row-svc .ill { transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.row-svc:hover .ill { transform: scale(1.06) rotate(-1.5deg); }
+.filt { animation: bob 2.6s ease-in-out infinite paused; }
+.fan { transform-box: view-box; transform-origin: 112px 79px; animation: spin 1.4s linear infinite paused; }
+.needle { transform-box: view-box; transform-origin: 58px 82px; animation: sweep 2.4s ease-in-out infinite paused; }
+.row-svc:hover .filt, .row-svc:hover .fan, .row-svc:hover .needle { animation-play-state: running; }
+.row-svc:hover .fan { animation-duration: .5s; }
+
+.offer { transition: transform .3s cubic-bezier(.2,.7,.2,1), border-color .3s, box-shadow .3s; }
+.offer:hover { border-color: var(--ice); }
+
+.map { margin-top: 26px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 10px; }
+.map svg { display: block; width: 100%; height: auto; }
+.map .route { stroke: var(--ice); stroke-width: 1.6; stroke-dasharray: 5 5; fill: none; opacity: .45; animation: dash 2.2s linear infinite; transition: opacity .2s, stroke-width .2s; }
+.map .route.hl { opacity: 1; stroke-width: 2.6; }
+.map .node { fill: var(--ice); transition: r .2s; }
+.map .pulse { fill: var(--ice); animation: pulse 2.4s ease-out infinite; }
+.map text { fill: var(--muted); font: 600 14px var(--body); transition: fill .2s; }
+.map g.hl text { fill: var(--fg); }
+.map g.hl .node { r: 7; }
+.map .note { font-size: 12.5px; color: var(--muted); margin: 6px 4px 2px; }
+.cities li { transition: padding .25s, background-color .25s; cursor: default; }
+.cities li.hl { padding-left: 12px; background: linear-gradient(90deg, var(--soft-ice), transparent); }
+.cities li.hl .name { color: var(--ice); }
+
+
+
+.wa-float { position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; align-items: center; gap: 10px; background: var(--ice); color: var(--on-ice); text-decoration: none; font: 700 15px/1 var(--body); padding: 14px 18px; border-radius: 99px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.6); transition: transform .2s, opacity .3s; }
+.wa-float svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.wa-float:hover { transform: translateY(-3px); }
+.wa-float.hide { opacity: 0; pointer-events: none; transform: translateY(12px); }
+@media (max-width: 600px) { .wa-float span { display: none; } .wa-float { padding: 15px; } }
+@media (max-width: 960px) { .ba-sec .wrap { grid-template-columns: minmax(0, 1fr); } .diag { grid-column: auto; } }
+
+</style>
+
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Ribeiro Climatização, início">
+      <svg class="mark" aria-hidden="true" width="36" height="36" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M134.0 50.0L134.0 10.0M134.0 26.0L124.4 16.4M134.0 26.0L143.6 16.4M134.0 50.0L99.4 30.0M113.2 38.0L100.1 41.5M113.2 38.0L109.7 24.9M134.0 50.0L99.4 70.0M113.2 62.0L109.7 75.1M113.2 62.0L100.1 58.5M134.0 50.0L134.0 90.0M134.0 74.0L143.6 83.6M134.0 74.0L124.4 83.6M134.0 50.0L168.6 70.0M154.8 62.0L167.9 58.5M154.8 62.0L158.3 75.1M134.0 50.0L168.6 30.0M154.8 38.0L158.3 24.9M154.8 38.0L167.9 41.5" style="stroke:var(--mk-ice)" stroke-width="8"/><path d="M99 70C62 82 50 104 64 120C80 138 128 136 132 158C135 176 118 186 100 190" style="stroke:var(--mk-air)" stroke-width="13"/><path d="M76 54C44 66 30 96 44 122C56 144 98 146 108 160" style="stroke:var(--mk-air)" stroke-width="9" opacity=".55"/></svg>
+      <span><b>RIBEIRO</b><small>CLIMATIZAÇÃO</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#empresas">Empresas e PMOC</a>
+      <a href="#onde-atendemos">Onde atendemos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-primary btn-sm cta" href="https://wa.me/5515996210972" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="btn btn-ghost btn-sm menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" aria-labelledby="h-hero">
+    <canvas class="air-bg" id="air" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Ar-condicionado em São Roque e região</p>
+        <h1 id="h-hero">Ar limpo, aparelho gelando bem</h1>
+        <p class="lede">Limpeza, instalação e manutenção de ar-condicionado em São Roque, Mairinque, Alumínio, Ibiúna, Sorocaba, Vargem Grande Paulista e Cotia. Você chama, a gente combina o melhor dia e resolve.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/5515996210972?text=Ol%C3%A1%2C%20Ribeiro%20Climatiza%C3%A7%C3%A3o!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+        </div>
+        <p class="reach">Atendimento pelo <strong>(15) 99621-0972</strong></p>
+        <a class="biz-link" href="#empresas"><span class="tagx">Empresas</span><span>PMOC, contratos, projetos e câmaras frias</span></a>
+      </div>
+
+      <aside class="feature" aria-labelledby="h-feat">
+        <span class="badge">Mais pedido</span>
+        <h2 id="h-feat">Limpeza de ar-condicionado</h2>
+        <svg class="ill feat-ill" viewBox="0 0 320 150" role="img" aria-label="Ilustração de um ar-condicionado split soltando ar limpo"><rect class="f" x="30" y="12" width="260" height="62" rx="14"/><path class="s thin" d="M44 56.64H276"/><path class="s" d="M41.2 76Q160.0 91.36 278.8 76"/><path class="s thin" d="M248 30.599999999999998h14"/><circle class="dot" cx="270" cy="30.599999999999998" r="2.6"/><path class="air" d="M78 104 q9.0 -5 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0"/><path class="air a2" d="M96 120 q9.0 -5 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0"/><path class="air a3" d="M114 136 q9.0 -5 18 0 t18 0 t18 0 t18 0 t18 0 t18 0"/><path class="spk" d="M42 103Q42 112 51 112Q42 112 42 121Q42 112 33 112Q42 112 42 103Z"/><path class="spk" d="M286 97Q286 104 293 104Q286 104 286 111Q286 104 279 104Q286 104 286 97Z"/><path class="spk" d="M262 133Q262 138 267 138Q262 138 262 143Q262 138 257 138Q262 138 262 133Z"/></svg>
+        <p>Com o uso, poeira e sujeira se acumulam dentro do aparelho. A limpeza deixa tudo em ordem de novo.</p>
+        <ul class="benefits">
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ar mais limpo no ambiente</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fim do cheiro ruim ao ligar</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aparelho gelando melhor, sem esforço extra</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Menos chance de pingar água no ambiente</span></li>
+        </ul>
+        <button class="btn btn-primary" type="button" data-service="t-limp">Agendar limpeza</button>
+      </aside>
+    </div>
+  </section>
+
+  <div class="signs">
+    <div class="wrap">
+      <h2>Sinais de que está na hora da limpeza</h2>
+      <ul aria-label="Toque nos sinais que você percebeu">
+        <li><button class="sign" type="button" aria-pressed="false" data-sign="cheiro ruim quando liga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20c-2-3 2-5 0-8s2-5 0-8M12 20c-2-3 2-5 0-8s2-5 0-8M17 20c-2-3 2-5 0-8s2-5 0-8"/></svg><span>Cheiro ruim quando liga</span><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span></button></li>
+        <li><button class="sign" type="button" aria-pressed="false" data-sign="está gelando menos que antes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M11 10v6"/><path d="M19 11V4M16.5 6.5 19 4l2.5 2.5"/></svg><span>Está gelando menos que antes</span><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span></button></li>
+        <li><button class="sign" type="button" aria-pressed="false" data-sign="água pingando da unidade interna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4.5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-6.5 6-11z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></svg><span>Água pingando da unidade interna</span><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span></button></li>
+        <li><button class="sign" type="button" aria-pressed="false" data-sign="barulho diferente do normal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 9.5a3.5 3.5 0 0 1 0 5M19 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Barulho diferente do normal</span><span class="box" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span></button></li>
+      </ul>
+      <div class="diag" aria-live="polite">
+        <div class="meter"><i id="meter"></i></div>
+        <p id="diagTxt">Toque nos sinais que você percebeu no seu aparelho.</p>
+        <a class="btn btn-primary btn-sm" id="diagCta" href="https://wa.me/5515996210972" target="_blank" rel="noopener">Agendar limpeza</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="ba-sec" id="antes-depois" aria-labelledby="h-ba">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">Antes e depois</p>
+        <h2 id="h-ba">A diferença que uma limpeza faz</h2>
+        <p>Arraste para comparar a serpentina do aparelho suja e limpa. É ali que poeira e umidade se acumulam, travam o ar e causam o mau cheiro.</p>
+        <p class="small">Ilustração. Em cada visita, mostramos fotos reais do antes e depois do seu aparelho.</p>
+      </div>
+      <div class="ba" id="ba">
+        <svg viewBox="0 0 600 300" role="img" aria-label="Comparação ilustrada entre a serpentina suja, à esquerda, e limpa, à direita">
+          <defs>
+            <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+            <clipPath id="dirtClip"><rect id="dirtRect" x="0" y="0" width="300" height="300"/></clipPath>
+          </defs>
+          <rect class="coil-bg" x="0" y="0" width="600" height="300"/>
+          <path class="tube" d="M40 92H560"/><path class="tube" d="M40 150H560"/><path class="tube" d="M40 208H560"/><line class="fin" x1="52" y1="52" x2="52" y2="248"/><line class="fin" x1="60" y1="52" x2="60" y2="248"/><line class="fin" x1="68" y1="52" x2="68" y2="248"/><line class="fin" x1="76" y1="52" x2="76" y2="248"/><line class="fin" x1="84" y1="52" x2="84" y2="248"/><line class="fin" x1="92" y1="52" x2="92" y2="248"/><line class="fin" x1="100" y1="52" x2="100" y2="248"/><line class="fin" x1="108" y1="52" x2="108" y2="248"/><line class="fin" x1="116" y1="52" x2="116" y2="248"/><line class="fin" x1="124" y1="52" x2="124" y2="248"/><line class="fin" x1="132" y1="52" x2="132" y2="248"/><line class="fin" x1="140" y1="52" x2="140" y2="248"/><line class="fin" x1="148" y1="52" x2="148" y2="248"/><line class="fin" x1="156" y1="52" x2="156" y2="248"/><line class="fin" x1="164" y1="52" x2="164" y2="248"/><line class="fin" x1="172" y1="52" x2="172" y2="248"/><line class="fin" x1="180" y1="52" x2="180" y2="248"/><line class="fin" x1="188" y1="52" x2="188" y2="248"/><line class="fin" x1="196" y1="52" x2="196" y2="248"/><line class="fin" x1="204" y1="52" x2="204" y2="248"/><line class="fin" x1="212" y1="52" x2="212" y2="248"/><line class="fin" x1="220" y1="52" x2="220" y2="248"/><line class="fin" x1="228" y1="52" x2="228" y2="248"/><line class="fin" x1="236" y1="52" x2="236" y2="248"/><line class="fin" x1="244" y1="52" x2="244" y2="248"/><line class="fin" x1="252" y1="52" x2="252" y2="248"/><line class="fin" x1="260" y1="52" x2="260" y2="248"/><line class="fin" x1="268" y1="52" x2="268" y2="248"/><line class="fin" x1="276" y1="52" x2="276" y2="248"/><line class="fin" x1="284" y1="52" x2="284" y2="248"/><line class="fin" x1="292" y1="52" x2="292" y2="248"/><line class="fin" x1="300" y1="52" x2="300" y2="248"/><line class="fin" x1="308" y1="52" x2="308" y2="248"/><line class="fin" x1="316" y1="52" x2="316" y2="248"/><line class="fin" x1="324" y1="52" x2="324" y2="248"/><line class="fin" x1="332" y1="52" x2="332" y2="248"/><line class="fin" x1="340" y1="52" x2="340" y2="248"/><line class="fin" x1="348" y1="52" x2="348" y2="248"/><line class="fin" x1="356" y1="52" x2="356" y2="248"/><line class="fin" x1="364" y1="52" x2="364" y2="248"/><line class="fin" x1="372" y1="52" x2="372" y2="248"/><line class="fin" x1="380" y1="52" x2="380" y2="248"/><line class="fin" x1="388" y1="52" x2="388" y2="248"/><line class="fin" x1="396" y1="52" x2="396" y2="248"/><line class="fin" x1="404" y1="52" x2="404" y2="248"/><line class="fin" x1="412" y1="52" x2="412" y2="248"/><line class="fin" x1="420" y1="52" x2="420" y2="248"/><line class="fin" x1="428" y1="52" x2="428" y2="248"/><line class="fin" x1="436" y1="52" x2="436" y2="248"/><line class="fin" x1="444" y1="52" x2="444" y2="248"/><line class="fin" x1="452" y1="52" x2="452" y2="248"/><line class="fin" x1="460" y1="52" x2="460" y2="248"/><line class="fin" x1="468" y1="52" x2="468" y2="248"/><line class="fin" x1="476" y1="52" x2="476" y2="248"/><line class="fin" x1="484" y1="52" x2="484" y2="248"/><line class="fin" x1="492" y1="52" x2="492" y2="248"/><line class="fin" x1="500" y1="52" x2="500" y2="248"/><line class="fin" x1="508" y1="52" x2="508" y2="248"/><line class="fin" x1="516" y1="52" x2="516" y2="248"/><line class="fin" x1="524" y1="52" x2="524" y2="248"/><line class="fin" x1="532" y1="52" x2="532" y2="248"/><line class="fin" x1="540" y1="52" x2="540" y2="248"/><line class="fin" x1="548" y1="52" x2="548" y2="248"/>
+          <g id="spks"></g>
+          <g clip-path="url(#dirtClip)">
+            <rect x="0" y="0" width="600" height="300" fill="#5C4A30" opacity=".5"/>
+            <g filter="url(#blur6)" fill="#3E3122" opacity=".75">
+              <ellipse cx="90" cy="90" rx="70" ry="40"/><ellipse cx="210" cy="190" rx="90" ry="45"/><ellipse cx="360" cy="110" rx="80" ry="38"/>
+              <ellipse cx="480" cy="210" rx="85" ry="42"/><ellipse cx="540" cy="70" rx="50" ry="30"/><ellipse cx="300" cy="250" rx="70" ry="25"/>
+            </g>
+            <g filter="url(#blur6)" fill="#4D5A2E" opacity=".55"><ellipse cx="150" cy="240" rx="40" ry="18"/><ellipse cx="430" cy="60" rx="34" ry="16"/></g>
+            <g id="dust" fill="#C9B79A" opacity=".55"></g>
+          </g>
+          <g class="handle" id="handle"><line x1="300" y1="0" x2="300" y2="300"/><circle cx="300" cy="150" r="20"/><path d="M293 143l-7 7 7 7M307 143l7 7-7 7"/></g>
+        </svg>
+        <span class="tag l">Antes</span><span class="tag r">Depois</span>
+        <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois da limpeza">
+        <span class="ba-focus"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" aria-labelledby="h-serv">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Serviços</p>
+          <h2 id="h-serv">O que a gente faz pelo seu ar-condicionado</h2>
+        </div>
+        <p>Do aparelho novo à manutenção do dia a dia. Escolha um serviço para pedir o orçamento.</p>
+      </div>
+      <div class="main-svc">
+        <div class="row-svc top-pick">
+          <div class="pic"><svg class="ill" viewBox="0 0 160 110" role="img" aria-label="Ilustração de limpeza: filtro retirado do aparelho"><rect class="f" x="14" y="8" width="132" height="40" rx="9"/><path class="s thin" d="M23 36.8H137"/><path class="s" d="M21.2 50Q80.0 59.2 138.8 50"/><path class="s thin" d="M109 20.0h14"/><circle class="dot" cx="131" cy="20.0" r="2.6"/><g class="filt"><rect class="f" x="34" y="66" width="92" height="32" rx="4"/><path class="s thin" d="M46 72V92"/><path class="s thin" d="M56 72V92"/><path class="s thin" d="M66 72V92"/><path class="s thin" d="M76 72V92"/><path class="s thin" d="M86 72V92"/><path class="s thin" d="M96 72V92"/><path class="s thin" d="M106 72V92"/><path class="s thin" d="M116 72V92"/></g><path class="s thin" d="M80 58v4m-4-3 4 4 4-4"/><path class="spk" d="M140 73Q140 80 147 80Q140 80 140 87Q140 80 133 80Q140 80 140 73Z"/><path class="spk" d="M22 84Q22 90 28 90Q22 90 22 96Q22 90 16 90Q22 90 22 84Z"/></svg></div>
+          <div><h3>Limpeza</h3><p class="tagline">O serviço mais contratado</p></div>
+          <p class="desc">Limpeza completa do aparelho para melhorar o ar, acabar com o mau cheiro e fazer o ar-condicionado voltar a gelar bem.</p>
+          <button class="btn btn-primary" type="button" data-service="t-limp">Orçar limpeza</button>
+        </div>
+        <div class="row-svc">
+          <div class="pic"><svg class="ill" viewBox="0 0 160 110" role="img" aria-label="Ilustração de instalação: unidade interna ligada à unidade externa"><rect class="f" x="8" y="8" width="96" height="32" rx="8"/><path class="s thin" d="M16 31.04H96"/><path class="s" d="M14.4 42Q56.0 48.96 97.6 42"/><path class="s thin" d="M68 17.6h14"/><circle class="dot" cx="90" cy="17.6" r="2.6"/><path class="s" d="M104 22H122V58"/><path class="s" d="M104 30H116V58"/><rect class="f" x="90" y="58" width="62" height="42" rx="5"/><g class="fan"><circle class="s" cx="112" cy="79" r="14"/><circle class="dot" cx="112" cy="79" r="2.6"/><path class="s thin" d="M112 69q6 4 0 10M122 82q-6 5-10-3M102 84q1-7 10-5"/></g><path class="s thin" d="M136 66V92M143 66V92"/><path class="s" d="M98 100v5M144 100v5"/></svg></div>
+          <div><h3>Instalação</h3><p class="tagline">Aparelho novo funcionando do jeito certo</p></div>
+          <p class="desc">Instalação do seu ar-condicionado com acabamento cuidadoso e teste antes de terminarmos o serviço.</p>
+          <button class="btn btn-ghost" type="button" data-service="t-inst">Orçar instalação</button>
+        </div>
+        <div class="row-svc">
+          <div class="pic"><svg class="ill" viewBox="0 0 160 110" role="img" aria-label="Ilustração de manutenção: manômetro ligado ao aparelho"><rect class="f" x="14" y="8" width="132" height="40" rx="9"/><path class="s thin" d="M23 36.8H137"/><path class="s" d="M21.2 50Q80.0 59.2 138.8 50"/><path class="s thin" d="M109 20.0h14"/><circle class="dot" cx="131" cy="20.0" r="2.6"/><path class="s" d="M80 82C104 82 116 70 116 54"/><circle class="f" cx="58" cy="82" r="21"/><path class="s thin" d="M43.49802711130808 85.83311653040246L39.63083434099024 86.8552809385098"/><path class="s thin" d="M44.43891786974408 75.58930179649255L40.82262930167583 73.87978227555723"/><path class="s thin" d="M51.75779745179286 68.36053859761478L50.09321010560429 64.72334889031205"/><path class="s thin" d="M62.01248242936881 67.5466272187421L63.08247774386716 63.692394477073336"/><path class="s thin" d="M70.38003422364517 73.53036289907448L73.68137668328389 71.27179300549433"/><path class="s thin" d="M72.92506247917039 83.49750124970242L76.9050791402825 83.89683491628973"/><path class="s thin" d="M72.53368632565967 85.71105938881784L76.40933601250225 86.70067522583594"/><path class="s needle" d="M58 82L68 72"/><circle class="dot" cx="58" cy="82" r="3"/><path class="s" d="M128 72l14 14m-4-18a7 7 0 0 0-9 9l-6 6"/></svg></div>
+          <div><h3>Manutenção</h3><p class="tagline">Preventiva e conserto</p></div>
+          <p class="desc">Revisões periódicas para evitar problemas e conserto quando o aparelho para ou apresenta defeito.</p>
+          <button class="btn btn-ghost" type="button" data-service="t-manut">Orçar manutenção</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="biz" id="empresas" aria-labelledby="h-biz">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Para empresas</p>
+          <h2 id="h-biz">Soluções para empresas</h2>
+        </div>
+        <p>PMOC, contratos de manutenção, projetos de infraestrutura e câmaras frias para comércios, escritórios, clínicas, indústrias e produtores.</p>
+      </div>
+      <div class="biz-main">
+        <article class="offer" aria-labelledby="h-pmoc">
+          <svg class="ill" viewBox="0 0 200 120" role="img" aria-label="Ilustração de uma prancheta com o plano de manutenção"><rect class="f" x="58" y="10" width="84" height="104" rx="7"/><rect class="f" x="82" y="4" width="36" height="12" rx="4"/><path class="s" d="M72 34l4 4 7-8"/><path class="s thin" d="M92 35H128"/><path class="s" d="M72 54l4 4 7-8"/><path class="s thin" d="M92 55H128"/><path class="s" d="M72 74l4 4 7-8"/><path class="s thin" d="M92 75H128"/><path class="s thin" d="M72 96H110"/><rect class="f" x="146" y="70" width="44" height="16" rx="5"/><path class="s thin" d="M152 80H184"/><rect class="f" x="10" y="44" width="40" height="15" rx="5"/><path class="s thin" d="M16 54H44"/></svg>
+          <span class="badge">Exigido por lei</span>
+          <h3 id="h-pmoc">PMOC</h3>
+          <p>O Plano de Manutenção, Operação e Controle é obrigatório pela Lei nº 13.589/2018 para ambientes de uso público e coletivo com ar-condicionado. A gente cuida disso para a sua empresa.</p>
+          <ul class="benefits">
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plano feito para os aparelhos da sua empresa</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Manutenções executadas conforme o plano</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Registro de cada atendimento, com relatório e fotos</span></li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-service="t-pmoc">Pedir orçamento de PMOC</button>
+        </article>
+        <article class="offer" aria-labelledby="h-contrato">
+          <svg class="ill" viewBox="0 0 200 120" role="img" aria-label="Ilustração de um prédio comercial com vários aparelhos de ar-condicionado"><rect class="f" x="40" y="12" width="96" height="102" rx="4"/><rect class="s thin" x="54" y="24" width="16" height="14" rx="2"/><rect class="s thin" x="80" y="24" width="16" height="14" rx="2"/><rect class="s thin" x="106" y="24" width="16" height="14" rx="2"/><rect class="s thin" x="54" y="48" width="16" height="14" rx="2"/><rect class="s thin" x="80" y="48" width="16" height="14" rx="2"/><rect class="s thin" x="106" y="48" width="16" height="14" rx="2"/><rect class="s thin" x="54" y="72" width="16" height="14" rx="2"/><rect class="s thin" x="80" y="72" width="16" height="14" rx="2"/><rect class="s thin" x="106" y="72" width="16" height="14" rx="2"/><path class="s" d="M76 114V98h24v16"/><path class="s" d="M24 114H184"/><rect class="f" x="140" y="26" width="34" height="20" rx="3"/><circle class="s thin" cx="152" cy="36" r="6"/><path class="s thin" d="M164 31v10M169 31v10"/><rect class="f" x="140" y="58" width="34" height="20" rx="3"/><circle class="s thin" cx="152" cy="68" r="6"/><path class="s thin" d="M164 63v10M169 63v10"/><path class="s thin" d="M136 36h4M136 68h4"/></svg>
+          <span class="badge">Mensalidade fixa</span>
+          <h3 id="h-contrato">Contrato de manutenção</h3>
+          <p>Um valor mensal para manter todos os aparelhos da empresa em dia, sem precisar pedir orçamento a cada problema.</p>
+          <ul class="benefits">
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Visitas preventivas em dia e horário combinados</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conserto com mão de obra incluída, conforme o contrato</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Relatório com fotos de cada visita</span></li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-service="t-plano">Pedir proposta de contrato</button>
+        </article>
+        <article class="offer" aria-labelledby="h-proj">
+          <svg class="ill" viewBox="0 0 200 120" role="img" aria-label="Ilustração de uma planta baixa com a posição dos aparelhos e o caminho da tubulação"><rect class="f" x="20" y="10" width="160" height="100" rx="4"/><path class="s thin" d="M100 10V58M100 78V110M20 62H66M86 62H100"/><rect class="f" x="34" y="18" width="44" height="12" rx="4"/><rect class="f" x="122" y="18" width="44" height="12" rx="4"/><path class="s" d="M56 30V44H144V30" stroke-dasharray="6 6"/><path class="s" d="M144 44H180"/><rect class="f" x="182" y="34" width="14" height="20" rx="3"/><circle class="dot" cx="40" cy="96" r="3"/><circle class="dot" cx="160" cy="96" r="3"/><path class="s thin" d="M36 104h8M156 104h8"/></svg>
+          <span class="badge">Obra ou reforma</span>
+          <h3 id="h-proj">Projeto de infraestrutura</h3>
+          <p>Planejamento do espaço para receber os aparelhos antes da instalação. Tudo fica previsto na obra, sem quebrar parede depois.</p>
+          <ul class="benefits">
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Posição certa dos aparelhos em cada ambiente</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Caminho da tubulação e do dreno definido antes da obra</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pontos elétricos previstos para cada equipamento</span></li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-service="t-proj">Pedir orçamento de projeto</button>
+        </article>
+        <article class="offer" aria-labelledby="h-cf">
+          <svg class="ill" viewBox="0 0 200 120" role="img" aria-label="Ilustração de uma câmara fria com termômetro"><rect class="f" x="30" y="16" width="118" height="94" rx="4"/><rect class="f" x="62" y="34" width="54" height="76" rx="2"/><path class="s" d="M106 66v12"/><rect class="f" x="44" y="4" width="90" height="14" rx="4"/><path class="s thin" d="M54 11h50"/><circle class="dot" cx="122" cy="11" r="2.6"/><path class="s" d="M89 46v18M81 50l16 10M97 50l-16 10"/><path class="s" d="M168 80V40a7 7 0 0 1 14 0v40a11 11 0 1 1-14 0z"/><path class="s" d="M175 92V60"/><path class="s thin" d="M186 50h6M186 62h6"/></svg>
+          <span class="badge">Comércio e produção</span>
+          <h3 id="h-cf">Câmaras frias</h3>
+          <p>Manutenção para manter a câmara na temperatura certa e proteger os produtos armazenados.</p>
+          <ul class="benefits">
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Manutenção preventiva programada</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conserto quando a câmara para ou perde temperatura</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Relatório com fotos de cada visita</span></li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-service="t-cf">Pedir orçamento de câmara fria</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="onde-atendemos" aria-labelledby="h-area">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">Onde atendemos</p>
+        <h2 id="h-area">Atendimento na sua cidade</h2>
+        <p>Atendemos casas e empresas nestas cidades. Está em outro lugar da região? Chame no WhatsApp e consulte.</p>
+        <div class="map"><svg id="mapSvg" viewBox="0 0 400 215" role="img" aria-label="Mapa ilustrativo com as cidades atendidas a partir de São Roque"></svg><p class="note">Mapa ilustrativo, posições aproximadas.</p></div>
+      </div>
+      <ul class="cities" aria-label="Cidades atendidas">
+        <li class="base" data-city="São Roque"><span class="name">São Roque</span><span class="uf">SP · Base</span></li>
+        <li data-city="Mairinque"><span class="name">Mairinque</span><span class="uf">SP</span></li>
+        <li data-city="Alumínio"><span class="name">Alumínio</span><span class="uf">SP</span></li>
+        <li data-city="Ibiúna"><span class="name">Ibiúna</span><span class="uf">SP</span></li>
+        <li data-city="Sorocaba"><span class="name">Sorocaba</span><span class="uf">SP</span></li>
+        <li data-city="Vargem Grande Paulista"><span class="name">Vargem Grande Paulista</span><span class="uf">SP</span></li>
+        <li data-city="Cotia"><span class="name">Cotia</span><span class="uf">SP</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how" id="como-funciona" aria-labelledby="h-how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Como funciona</p>
+          <h2 id="h-how">Simples do começo ao fim</h2>
+        </div>
+        <p>Você fala com a gente direto pelo WhatsApp, sem intermediários.</p>
+      </div>
+      <ol>
+        <li><b>Você chama</b><span>Conte o que precisa pelo WhatsApp ou pelo formulário abaixo.</span></li>
+        <li><b>A gente combina</b><span>Passamos o orçamento e marcamos o melhor dia para você.</span></li>
+        <li><b>Serviço feito</b><span>Fazemos o serviço, testamos o aparelho e mostramos como ficou.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contato" aria-labelledby="h-contato">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">Orçamento</p>
+        <h2 id="h-contato">Peça seu orçamento</h2>
+        <p>Preencha em poucos segundos. A mensagem fica pronta para você enviar pelo WhatsApp.</p>
+        <div class="channels">
+          <div class="channel"><span class="k">Telefone e WhatsApp</span><span class="v" id="c-tel">(15) 99621-0972</span><button class="copy" type="button" data-copy="c-tel">Copiar</button></div>
+          <div class="channel"><span class="k">E-mail</span><span class="v" id="c-mail">ribeiros.climatizacao@gmail.com</span><button class="copy" type="button" data-copy="c-mail">Copiar</button></div>
+          <div class="channel"><span class="k">Endereço</span><span class="v" id="c-end">Rua Santa Leocádia, Jardim Villaça, São Roque, SP · CEP 18135-310</span><button class="copy" type="button" data-copy="c-end">Copiar</button></div>
+        </div>
+      </div>
+
+      <form id="form" novalidate aria-labelledby="h-form">
+        <h3 id="h-form">Pedido de orçamento</h3>
+        <p>Campos opcionais podem ficar em branco.</p>
+        <fieldset>
+          <legend>Qual serviço?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="tipo" id="t-limp" value="Limpeza de ar-condicionado" checked><span>Limpeza</span></label>
+            <label class="choice"><input type="radio" name="tipo" id="t-inst" value="Instalação de ar-condicionado"><span>Instalação</span></label>
+            <label class="choice"><input type="radio" name="tipo" id="t-manut" value="Manutenção / conserto de ar-condicionado"><span>Manutenção ou conserto</span></label>
+            <label class="choice"><input type="radio" name="tipo" id="t-pmoc" value="PMOC para empresa"><span>PMOC</span></label>
+            <label class="choice"><input type="radio" name="tipo" id="t-plano" value="Contrato de manutenção para empresa"><span>Contrato para empresa</span></label>
+            <label class="choice"><input type="radio" name="tipo" id="t-proj" value="Projeto de infraestrutura"><span>Projeto</span></label>
+            <label class="choice"><input type="radio" name="tipo" id="t-cf" value="Câmara fria"><span>Câmara fria</span></label>
+          </div>
+        </fieldset>
+        <div class="row">
+          <div class="field"><label for="f-nome">Seu nome</label><input type="text" id="f-nome" name="nome" autocomplete="name" required><span class="err" id="e-nome" hidden>Informe seu nome.</span></div>
+          <div class="field"><label for="f-cidade">Cidade</label>
+            <select id="f-cidade" name="cidade" required>
+              <option value="">Escolha a cidade</option>
+              <option>São Roque</option>
+              <option>Mairinque</option>
+              <option>Alumínio</option>
+              <option>Ibiúna</option>
+              <option>Sorocaba</option>
+              <option>Vargem Grande Paulista</option>
+              <option>Cotia</option>
+              <option value="Outra">Outra cidade</option>
+            </select>
+            <span class="err" id="e-cidade" hidden>Escolha a cidade para calcularmos o deslocamento.</span></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="f-qtd">Quantos aparelhos?</label><input type="number" id="f-qtd" name="qtd" min="1" max="999" inputmode="numeric" value="1"></div>
+          <div class="field"><label for="f-bairro">Bairro <span class="opt">(ou outra cidade)</span></label><input type="text" id="f-bairro" name="bairro" placeholder="Ex.: Centro"></div>
+        </div>
+        <div class="field"><label for="f-empresa">Empresa <span class="opt">(opcional)</span></label><input type="text" id="f-empresa" name="empresa" autocomplete="organization"></div>
+        <div class="field"><label for="f-msg">Algo mais? <span class="opt">(opcional)</span></label><textarea id="f-msg" name="msg" placeholder="Ex.: split de 12.000 BTUs no quarto, com cheiro ruim"></textarea></div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Montar mensagem</button>
+        </div>
+        <div id="out" hidden>
+          <p class="opt" style="margin-bottom:8px">Sua mensagem:</p>
+          <div class="preview" id="preview" tabindex="0"></div>
+          <div class="form-actions" style="margin-top:12px">
+            <a class="btn btn-primary" id="waLink" href="https://wa.me/5515996210972" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+            <button class="btn btn-ghost" type="button" id="copyMsg">Copiar mensagem</button>
+            <span class="status" id="status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="lockup" role="img" aria-label="Logotipo Ribeiro Climatização"><svg class="mark" aria-hidden="true" width="84" height="84" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M134.0 50.0L134.0 10.0M134.0 26.0L124.4 16.4M134.0 26.0L143.6 16.4M134.0 50.0L99.4 30.0M113.2 38.0L100.1 41.5M113.2 38.0L109.7 24.9M134.0 50.0L99.4 70.0M113.2 62.0L109.7 75.1M113.2 62.0L100.1 58.5M134.0 50.0L134.0 90.0M134.0 74.0L143.6 83.6M134.0 74.0L124.4 83.6M134.0 50.0L168.6 70.0M154.8 62.0L167.9 58.5M154.8 62.0L158.3 75.1M134.0 50.0L168.6 30.0M154.8 38.0L158.3 24.9M154.8 38.0L167.9 41.5" style="stroke:var(--mk-ice)" stroke-width="8"/><path d="M99 70C62 82 50 104 64 120C80 138 128 136 132 158C135 176 118 186 100 190" style="stroke:var(--mk-air)" stroke-width="13"/><path d="M76 54C44 66 30 96 44 122C56 144 98 146 108 160" style="stroke:var(--mk-air)" stroke-width="9" opacity=".55"/></svg><b aria-hidden="true">RIBEIRO</b><small aria-hidden="true">CLIMATIZAÇÃO</small></div>
+    <div>
+      <p>Limpeza, instalação e manutenção de ar-condicionado. PMOC, contratos de manutenção para empresas e projetos de infraestrutura. Também atendemos câmaras frias.</p>
+      <p style="margin-top:10px">Atendemos São Roque, Mairinque, Alumínio, Ibiúna, Sorocaba, Vargem Grande Paulista, Cotia e região.</p>
+      <p style="margin-top:10px">Rua Santa Leocádia, Jardim Villaça, São Roque, SP · CEP 18135-310</p>
+      <p style="margin-top:10px">(15) 99621-0972 · ribeiros.climatizacao@gmail.com</p>
+      <p style="margin-top:10px">CNPJ 64.604.165/0001-55</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <a href="#servicos">Serviços</a>
+      <a href="#empresas">Empresas e PMOC</a>
+      <a href="#onde-atendemos">Onde atendemos</a>
+      <a href="#contato">Orçamento</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="https://wa.me/5515996210972?text=Ol%C3%A1%2C%20Ribeiro%20Climatiza%C3%A7%C3%A3o!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar com a Ribeiro Climatização no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5"/></svg><span>WhatsApp</span></a>
+
+<script>
+(function () {
+  var WA = '5515996210972';
+
+  var menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = 'Menu'; }
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? 'Fechar' : 'Menu';
+  });
+  nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') closeMenu(); });
+
+  document.querySelectorAll('[data-service]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var r = document.getElementById(b.dataset.service);
+      if (r) r.checked = true;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.getElementById('contato').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+      setTimeout(function () { document.getElementById('f-nome').focus({ preventScroll: true }); }, reduce ? 0 : 450);
+    });
+  });
+
+  function copyText(text, el, done) {
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(el); var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      done(false);
+    }
+    try { navigator.clipboard.writeText(text).then(function () { done(true); }, fallback); } catch (e) { fallback(); }
+  }
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.dataset.copy);
+      copyText(el.textContent.trim(), el, function (ok) { b.textContent = ok ? 'Copiado' : 'Selecionado'; setTimeout(function () { b.textContent = 'Copiar'; }, 1800); });
+    });
+  });
+
+  var form = document.getElementById('form'), out = document.getElementById('out'), preview = document.getElementById('preview');
+  var waLink = document.getElementById('waLink'), status = document.getElementById('status');
+  function val(id) { return document.getElementById(id).value.trim(); }
+  function flag(id, bad) { document.getElementById('e-' + id).hidden = !bad; document.getElementById('f-' + id).setAttribute('aria-invalid', bad ? 'true' : 'false'); }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nome = val('f-nome'), cidade = document.getElementById('f-cidade').value;
+    flag('nome', !nome); flag('cidade', !cidade);
+    if (!nome) { document.getElementById('f-nome').focus(); return; }
+    if (!cidade) { document.getElementById('f-cidade').focus(); return; }
+    var tipo = form.querySelector('input[name="tipo"]:checked').value;
+    var qtd = Math.max(1, parseInt(val('f-qtd'), 10) || 1), empresa = val('f-empresa'), msg = val('f-msg');
+    var lines = [
+      'Olá, Ribeiro Climatização! Gostaria de um orçamento.',
+      '',
+      'Serviço: ' + tipo,
+      'Quantidade: ' + qtd + (qtd === 1 ? ' aparelho' : ' aparelhos'),
+      'Nome: ' + nome + (empresa ? ' (' + empresa + ')' : ''),
+      'Local: ' + (cidade === 'Outra' ? (val('f-bairro') || 'outra cidade') : cidade + (val('f-bairro') ? ', ' + val('f-bairro') : ''))
+    ];
+    if (msg) lines.push('', msg);
+    var text = lines.join('\n');
+    preview.textContent = text;
+    waLink.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+    status.textContent = '';
+    out.hidden = false;
+    preview.focus();
+  });
+  document.getElementById('copyMsg').addEventListener('click', function () {
+    copyText(preview.textContent, preview, function (ok) { status.textContent = ok ? 'Mensagem copiada.' : 'Texto selecionado. Use o copiar do seu aparelho.'; });
+  });
+
+  // ---------- movimento
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(pointer: fine)').matches;
+
+  // cabeçalho e barra de progresso
+  var top = document.querySelector('.top'), prog = document.getElementById('prog'), waFloat = document.getElementById('waFloat');
+  var contato = document.getElementById('contato');
+  function onScroll() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    prog.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+    top.classList.toggle('scrolled', h.scrollTop > 8);
+    var r = contato.getBoundingClientRect();
+    waFloat.classList.toggle('hide', h.scrollTop < 300 || (r.top < innerHeight * .6 && r.bottom > 0));
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // ar frio na abertura
+  var cv = document.getElementById('air'), ctx = cv.getContext && cv.getContext('2d');
+  var hero = document.getElementById('inicio');
+  var W = 0, H = 0, parts = [], mouse = { x: -999, y: -999 }, col = '125,183,226', running = false, t0 = 0, raf = 0;
+  function readColor() {
+    var c = getComputedStyle(document.documentElement).getPropertyValue('--ice').trim();
+    var m = /^#([0-9a-f]{6})/i.exec(c);
+    if (m) { var n = parseInt(m[1], 16); col = (n >> 16 & 255) + ',' + (n >> 8 & 255) + ',' + (n & 255); }
+  }
+  function sizeAir() {
+    if (!ctx) return;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    readColor();
+    var n = Math.min(340, Math.round(W * H / 4200));
+    parts = [];
+    for (var i = 0; i < n; i++) parts.push({ x: Math.random() * W, y: Math.random() * H, v: .5 + Math.random() * 1.3, len: 10 + Math.random() * 26, flake: Math.random() < .08, s: 2.5 + Math.random() * 3.5, a: .3 + Math.random() * .55 });
+    if (!running) frame(performance.now());
+  }
+  function flake(x, y, s) {
+    ctx.beginPath();
+    for (var k = 0; k < 3; k++) { var ang = k * Math.PI / 3; ctx.moveTo(x - Math.cos(ang) * s, y - Math.sin(ang) * s); ctx.lineTo(x + Math.cos(ang) * s, y + Math.sin(ang) * s); }
+    ctx.stroke();
+  }
+  function frame(t) {
+    if (!ctx || !W) return;
+    var dt = Math.min(48, t - (t0 || t)); t0 = t;
+    ctx.clearRect(0, 0, W, H);
+    ctx.lineCap = 'round';
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      var ang = Math.sin(p.y * .012 + t * .0004) * .45 + Math.cos(p.x * .004 - t * .0002) * .25;
+      var vx = Math.cos(ang) * p.v, vy = Math.sin(ang) * p.v;
+      var dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
+      if (d2 < 14400) { var f = (14400 - d2) / 14400 * 2.4, d = Math.sqrt(d2) || 1; vx += dx / d * f; vy += dy / d * f; }
+      if (running) { p.x += vx * dt * .06; p.y += vy * dt * .06; }
+      if (p.x > W + 20) { p.x = -20; p.y = Math.random() * H; } if (p.x < -20) p.x = W + 20;
+      if (p.y > H + 20) p.y = -20; if (p.y < -20) p.y = H + 20;
+      ctx.strokeStyle = 'rgba(' + col + ',' + p.a + ')';
+      if (p.flake) { ctx.lineWidth = 1.2; flake(p.x, p.y, p.s); }
+      else { ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - vx * p.len * .6, p.y - vy * p.len * .6); ctx.stroke(); }
+    }
+    if (running) raf = requestAnimationFrame(frame);
+  }
+  function setRun(on) {
+    if (reduce || !ctx) on = false;
+    if (on === running) return;
+    running = on; t0 = 0;
+    if (on) raf = requestAnimationFrame(frame); else cancelAnimationFrame(raf);
+  }
+  if (ctx) {
+    sizeAir();
+    var heroIO = new IntersectionObserver(function (es) { setRun(es[0].isIntersecting && !document.hidden); });
+    heroIO.observe(hero);
+    document.addEventListener('visibilitychange', function () { setRun(!document.hidden && hero.getBoundingClientRect().bottom > 0); });
+    var rsTimer; window.addEventListener('resize', function () { clearTimeout(rsTimer); rsTimer = setTimeout(sizeAir, 150); });
+    hero.addEventListener('pointermove', function (e) { var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+    hero.addEventListener('pointerleave', function () { mouse.x = mouse.y = -999; });
+    var themeMO = new MutationObserver(function () { readColor(); if (!running) frame(performance.now()); });
+    themeMO.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { readColor(); });
+  }
+
+  // cartão de destaque inclina com o cursor
+  var feat = document.querySelector('.feature');
+  if (feat && fine && !reduce) {
+    feat.addEventListener('pointermove', function (e) {
+      var r = feat.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      feat.style.transform = 'perspective(900px) rotateY(' + (x * 7) + 'deg) rotateX(' + (-y * 7) + 'deg)';
+    });
+    feat.addEventListener('pointerleave', function () { feat.style.transform = ''; });
+  }
+
+  // sinais: diagnóstico rápido
+  var signs = Array.prototype.slice.call(document.querySelectorAll('.sign'));
+  var meter = document.getElementById('meter'), diagTxt = document.getElementById('diagTxt'), diagCta = document.getElementById('diagCta');
+  var MSG = ['Toque nos sinais que você percebeu no seu aparelho.', '<b>Já vale agendar uma limpeza.</b> Um sinal costuma ser o primeiro aviso.', '<b>Seu ar-condicionado está pedindo limpeza.</b>', '<b>Limpeza urgente:</b> quanto antes, melhor para o aparelho.', '<b>Limpeza urgente:</b> quanto antes, melhor para o aparelho.'];
+  function updDiag() {
+    var on = signs.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; });
+    meter.style.width = (on.length / signs.length * 100) + '%';
+    meter.classList.toggle('hot', on.length >= 3);
+    diagTxt.innerHTML = MSG[on.length];
+    var txt = on.length ? 'Olá, Ribeiro Climatização! Meu ar-condicionado está com: ' + on.map(function (b) { return b.getAttribute('data-sign'); }).join('; ') + '. Gostaria de agendar uma limpeza.' : 'Olá, Ribeiro Climatização! Gostaria de agendar uma limpeza.';
+    diagCta.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
+  }
+  signs.forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); updDiag(); }); });
+
+  // antes e depois
+  var dust = document.getElementById('dust'), spks = document.getElementById('spks');
+  if (dust) {
+    var seed = 7, rnd = function () { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }, out = '';
+    for (var i = 0; i < 160; i++) out += '<circle cx="' + (rnd() * 600).toFixed(1) + '" cy="' + (rnd() * 300).toFixed(1) + '" r="' + (1 + rnd() * 2.6).toFixed(1) + '"/>';
+    dust.innerHTML = out;
+    var sp = '', pts = [[380, 70], [470, 130], [540, 230], [330, 200], [420, 255]];
+    pts.forEach(function (q, k) { var r = k % 2 ? 7 : 10, x = q[0], y = q[1]; sp += '<path class="spk" d="M' + x + ' ' + (y - r) + 'Q' + x + ' ' + y + ' ' + (x + r) + ' ' + y + 'Q' + x + ' ' + y + ' ' + x + ' ' + (y + r) + 'Q' + x + ' ' + y + ' ' + (x - r) + ' ' + y + 'Q' + x + ' ' + y + ' ' + x + ' ' + (y - r) + 'Z"/>'; });
+    spks.innerHTML = sp;
+  }
+  var baRange = document.getElementById('baRange'), dirtRect = document.getElementById('dirtRect'), handle = document.getElementById('handle');
+  function setBA(v) { var x = v * 6; dirtRect.setAttribute('width', x); handle.setAttribute('transform', 'translate(' + (x - 300) + ' 0)'); }
+  if (baRange) {
+    baRange.addEventListener('input', function () { setBA(+baRange.value); baTouched = true; });
+    var baTouched = false;
+    var baIO = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting || baTouched || reduce) return;
+      baIO.disconnect();
+      var start = performance.now();
+      (function swing(t) {
+        if (baTouched) return;
+        var k = Math.min(1, (t - start) / 2200), v = 50 + Math.sin(k * Math.PI * 2) * 30 * (1 - k);
+        baRange.value = v; setBA(v);
+        if (k < 1) requestAnimationFrame(swing);
+      })(start);
+    }, { threshold: .5 });
+    baIO.observe(baRange);
+  }
+
+  // mapa das cidades
+  var CITIES = [
+    ['São Roque', 236, 64, 'ar'], ['Ibiúna', 181, 172, 'b'], ['Mairinque', 204, 84, 'br'], ['Alumínio', 158, 70, 'b'],
+    ['Sorocaba', 44, 44, 'b'], ['Vargem Grande Paulista', 292, 128, 'b'], ['Cotia', 360, 130, 'a']
+  ];
+  var mapSvg = document.getElementById('mapSvg');
+  if (mapSvg) {
+    var base = CITIES[0], m = '';
+    CITIES.slice(1).forEach(function (c) { m += '<path class="route" data-city="' + c[0] + '" d="M' + base[1] + ' ' + base[2] + ' Q ' + ((base[1] + c[1]) / 2) + ' ' + (Math.min(base[2], c[2]) - 10) + ' ' + c[1] + ' ' + c[2] + '"/>'; });
+    CITIES.forEach(function (c, k) {
+      var lx = c[1], ly = c[2] + 22, anchor = 'middle', label = c[0] === 'Vargem Grande Paulista' ? 'V. Grande Paulista' : c[0];
+      if (c[3] === 'a') ly = c[2] - 12;
+      if (c[3] === 'ar') { lx = c[1] + 8; ly = c[2] - 10; anchor = 'start'; }
+      if (c[3] === 'br') { lx = c[1] + 6; ly = c[2] + 20; anchor = 'start'; }
+      if (c[3] === 'vg') { lx = c[1] + 4; ly = c[2] - 12; anchor = 'end'; }
+      if (k === 0) label = 'São Roque (base)';
+      m += '<g data-city="' + c[0] + '">' + (k === 0 ? '<circle class="pulse" cx="' + c[1] + '" cy="' + c[2] + '" r="5"/>' : '') +
+        '<circle class="node" cx="' + c[1] + '" cy="' + c[2] + '" r="' + (k === 0 ? 7 : 5) + '"/><text x="' + lx + '" y="' + ly + '" text-anchor="' + anchor + '">' + label + '</text></g>';
+    });
+    mapSvg.innerHTML = m;
+    var lis = Array.prototype.slice.call(document.querySelectorAll('.cities li[data-city]'));
+    function hl(name) {
+      lis.forEach(function (li) { li.classList.toggle('hl', li.getAttribute('data-city') === name); });
+      mapSvg.querySelectorAll('[data-city]').forEach(function (el) { el.classList.toggle('hl', el.getAttribute('data-city') === name); });
+    }
+    lis.forEach(function (li) { li.addEventListener('pointerenter', function () { hl(li.getAttribute('data-city')); }); li.addEventListener('click', function () { hl(li.getAttribute('data-city')); }); });
+    mapSvg.querySelectorAll('g[data-city]').forEach(function (g) { g.addEventListener('pointerenter', function () { hl(g.getAttribute('data-city')); }); });
+    document.querySelector('.cities').addEventListener('pointerleave', function () { hl(''); });
+    mapSvg.addEventListener('pointerleave', function () { hl(''); });
+  }
+
+})();
+</script>
+
+
+</body>
+</html>
