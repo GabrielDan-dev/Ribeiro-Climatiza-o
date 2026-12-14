@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WH4BDTQQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07182C">
@@ -891,6 +897,16 @@ footer nav a:hover { color: var(--fg); }
   }
 
 })();
+
+// avisa o Google Tag Manager quando alguém clica no WhatsApp ou no telefone
+document.addEventListener('click', function (ev) {
+  var a = ev.target.closest && ev.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href') || '', tipo = /wa\.me|api\.whatsapp\.com/.test(h) ? 'clique_whatsapp' : (/^tel:/.test(h) ? 'clique_telefone' : '');
+  if (!tipo) return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: tipo, local_do_clique: a.id || a.className || a.textContent.trim().slice(0, 40) });
+}, true);
 </script>
 
 
